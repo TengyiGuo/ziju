@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html data-page-node-id="PU5JSqjQM5FReSiKNMHo8u" lang="zh-CN">
+<head data-page-node-id="0TVnW2QdltCYWBhasTsxGJ">
+<script data-page-node-id="KLvxfjrQ0p6zbJF8xwsaNj" src="/page/page_comm/inject.js"></script>
+  <meta data-page-node-id="7FObJ4uBi1StBVAz1OmFOJ" charset="UTF-8">
+  <meta data-page-node-id="kV4LKAW0JjIv2vHEBopoAQ" content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
+  <meta data-page-node-id="7MMRYowcmX37QYObTRM25Y" content="#6d5efc" name="theme-color">
+  <title data-page-node-id="z1yl3INvA5otuCJtlcF7iB" data-pnid-children="FY1R2uBXWus80GA702aLkg">字句 · 每日文案</title>
+  <link data-page-node-id="ingqCmta6ToniUPk60tx2i" href="styles.css" rel="stylesheet">
+</head>
+<body data-page-node-id="98WQNcp2BqJdzKTm9k9iUe">
+
+  <!--pnid:SPf7HE0PLlsCndg5Gru7V3--><!-- ===================== 解锁页 ===================== -->
+  <div data-page-node-id="gfiErjBaAlYFno1jnKBEwO" class="gate" id="gate">
+    <div data-page-node-id="nxNjntlp5LKu5xjeYlV8qs" class="gate-card">
+      <div data-page-node-id="tXwLH38RB3OX6o1Gz6UeeA" class="brand">
+        <div data-page-node-id="IYGnSH48uHJFfMxtHda8ph" class="brand-mark"><!--pnid:zw1XxBvWMWGBwszvbe7j6R-->字</div>
+        <div data-page-node-id="SuxySL2rInAjkwi6TbXWdv">
+          <div data-page-node-id="x0co5RIQRXSwsJr6Mibzgu" class="brand-name"><!--pnid:VIBJWkpepXfW2Gg7SFKanW-->字句</div>
+          <div data-page-node-id="0Ypv3vMjG19NFj3PPeJWFV" class="brand-sub"><!--pnid:ZCyzHCdm62pOsaKG10zD7y-->每日文案 · 私人收藏</div>
+        </div>
+      </div>
+
+      <div data-page-node-id="BAr5qZbcn9sfCIwjGONB2j" class="gate-mode hidden" id="gateModeNew">
+        <h1 data-page-node-id="ICVdfPmYJFqV2lYy5C1ugX"><!--pnid:6rPZOnsZkMAk6ZmJBry9ha-->设一个密码，开始收藏</h1>
+        <p data-page-node-id="xfNqjdG6O9RZlqAHVSlpJ6" class="gate-tip"><!--pnid:vC6OYWAPpnYWVCLHlx3guB-->密码就是开启文案库的钥匙，忘记将无法找回。内容会被加密后保存。</p>
+        <input data-page-node-id="QQEhFTZj9jGXt40DLDArEx" autocomplete="new-password" class="input" id="setupPwd" placeholder="设置密码（至少 4 位）" type="password">
+        <input data-page-node-id="t5hYG1ywWbQnH2FiFBFQS7" autocomplete="new-password" class="input" id="setupPwd2" placeholder="再输入一次密码" type="password">
+        <button data-page-node-id="j5obRbUYscowuMg5Ghytvx" class="btn btn-primary btn-block" id="setupBtn"><!--pnid:Zoq5VPmx0hUOzoBBLwBjNl-->创建我的文案库</button>
+      </div>
+
+      <div data-page-node-id="g6DOX2fUUmlkulWXzpuTh4" class="gate-mode hidden" id="gateModeUnlock">
+        <h1 data-page-node-id="5eu5IZtraMs36f2Q70JeOC"><!--pnid:j8x8PfZsLYNyLvU72ZjAul-->欢迎回来</h1>
+        <p data-page-node-id="Mr14JCZxcOUAaxveAt2jSq" class="gate-tip"><!--pnid:kvignaKRoCML7Ix6RDbcrC-->输入密码解锁你的文案库</p>
+        <input data-page-node-id="3yg84ADCJVWNmKHGnTNMaT" autocomplete="current-password" class="input" id="unlockPwd" placeholder="输入密码" type="password">
+        <button data-page-node-id="sum2WikGnOaQR23T7yL1Ac" class="btn btn-primary btn-block" id="unlockBtn"><!--pnid:hY1VmhVMBWT2z4IYT5EPgB-->解锁</button>
+        <div data-page-node-id="emZs3S43slJz99xt6OBfxH" class="err-msg" id="unlockErr"></div>
+      </div>
+
+      <div data-page-node-id="vVEEt4pCLcSFGtNjO7u853" class="gate-config" id="gateConfig">
+        <details data-page-node-id="g2IM6OpYgq08S3nBBOntcN">
+          <summary data-page-node-id="c0tlifvYCFRm3WH0jlQTFR"><!--pnid:iJLRYzhlf5JbU3itueL44W-->配置 Supabase（首次使用需填写）</summary>
+          <input data-page-node-id="6WDsLGJJhGaoFAQPKwmgNf" class="input" id="cfgUrl" placeholder="Supabase URL，如 https://xxx.supabase.co" type="text">
+          <input data-page-node-id="uBK9odvPkdOWwtjVJ5utXn" class="input" id="cfgKey" placeholder="Supabase anon key" type="text">
+          <button data-page-node-id="W7GBlYl5pXI8niVP4SAsAE" class="btn btn-ghost btn-block" id="cfgSave"><!--pnid:GUiw61otj61vmBtl980lt5-->保存配置到本设备</button>
+          <p data-page-node-id="kzdWWBXh9WOcadbVlNymV9" class="cfg-help"><!--pnid:yKn9AFKWa6OkA06wdGdhVh-->也可直接修改 config.js，配置会随网站部署到所有设备。详细步骤见 README。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!--pnid:uAhdPIetpOtEMGYc7NuGnQ--><!-- ===================== 主应用 ===================== -->
+  <div data-page-node-id="wZhCjxnWfDf9roNPlm8bjy" class="app hidden" id="app">
+
+    <header data-page-node-id="rmBP0SWN7xavz2XF2v8ZqJ" class="topbar">
+      <div data-page-node-id="FLfeEWYgIniydMWol14NvE" class="topbar-title">
+        <span data-page-node-id="O9xbfK893m3abndJ4wTcxR" class="topbar-mark"><!--pnid:re3Ud0QPmlcj2HD85OA3Mf-->字</span>
+        <span data-page-node-id="2KiC7IofwcmXjU0WTFa9GN"><!--pnid:KB4cR0CVLfSBBdf02B4DXU-->字句</span>
+      </div>
+      <div data-page-node-id="U1Gs4QcJmRhGUamar77AcB" class="topbar-right">
+        <span data-page-node-id="S5GY8Q6mIzrG4wPfnx5F7J" class="sync-status" id="syncStatus"><!--pnid:5KDZSdvGVOqnnPzaLpV2k5-->已同步</span>
+        <button data-page-node-id="qeDuUU5bzFewFPQu0NAiu9" class="icon-btn" id="lockBtn" title="锁定">
+          <svg data-page-node-id="0gmAUmQDI35A3jl7rSN6VN" viewBox="0 0 24 24"><path data-page-node-id="Ya2h5h9bwPmXaaUspBm9Zu" d="M6 10V7a6 6 0 1 1 12 0v3M5 10h14v11H5z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!--pnid:slcwseNaa3IymKBo1YaICx--><!-- 顶部标签导航（桌面端） -->
+    <nav data-page-node-id="G1h4L1quwoQGDRT1ETDFkW" class="desktop-nav">
+      <button data-page-node-id="P15kR5rbbz0NarzwohtNzg" class="nav-item active" data-view="library">
+        <svg data-page-node-id="jO4MFRYMDKs6qph2ekyfgn" viewBox="0 0 24 24"><path data-page-node-id="2NwAw4wYpw06JkLB78oUEo" d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5"/></svg><span data-page-node-id="Te1ipFuRxhuUfdaC0errEe"><!--pnid:8pN3ZMfs1sO3fQqKWVm34i-->文案库</span>
+      </button>
+      <button data-page-node-id="UCJgd5pzq6VHMO7lZrm2QC" class="nav-item" data-view="calendar">
+        <svg data-page-node-id="vOxHU68hMEUverkGnjIY6v" viewBox="0 0 24 24"><path data-page-node-id="p3iblis2tVUD0M8qVpEFLh" d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><span data-page-node-id="m3NrtvdYDZQZNDVOCMEwiJ"><!--pnid:dhg7lgNKwqxLkaJWKnOW59-->每日记录</span>
+      </button>
+      <button data-page-node-id="IFnNSkt2jOJS166pTsdG8o" class="nav-item" data-view="settings">
+        <svg data-page-node-id="5SFQXwd6MWRLnBiwM72SjZ" viewBox="0 0 24 24"><path data-page-node-id="tpaAIIVKa6tm43LSkPHdXT" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21h-4v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L4.1 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H3v-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3A1.7 1.7 0 0 0 10 3V3h4v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1H21v4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span data-page-node-id="6YwVTk8vsDZaCpksuARmVt"><!--pnid:Jg9rtlhdnywh2DFblTq7gB-->设置</span>
+      </button>
+    </nav>
+
+    <main data-page-node-id="82iRC8o2syDV3uT11JiqQt" class="content">
+      <!--pnid:u9Sxv5kHy5QIAm22s7i2Je--><!-- ---------- 文案库 ---------- -->
+      <section data-page-node-id="WEQnMKtuTahkrwg54Buxo2" class="view" id="view-library">
+        <div data-page-node-id="jQqbfdXlqBtUIKv88umloz" class="view-head">
+          <h2 data-page-node-id="LzPiSVaHl0kpFHaOIWB50f"><!--pnid:DTy9cTARdeR1wIuR8TLxp5-->文案库</h2>
+          <button data-page-node-id="ZAynPpIsSVVTrWMFooIvEI" class="btn btn-primary btn-sm" id="addNoteBtn"><!--pnid:arc60l0J5wCHczbeiavSct-->+ 新文案</button>
+        </div>
+        <div data-page-node-id="C4QLmnYK5LK6o10IX3rAEx" class="search-row">
+          <input data-page-node-id="JLpsmQ9mx6C4v322dpZfkz" class="input" id="searchInput" placeholder="搜索文案内容或标签…" type="text">
+        </div>
+        <div data-page-node-id="FM2tFVFO5KL8qQhrPBjUsK" class="tag-filters" id="tagFilters"></div>
+        <div data-page-node-id="L7xjsWxpwUHtbUxHWXGP1t" class="note-list" id="noteList"></div>
+        <div data-page-node-id="C1v67Th92tTm0JWvSmUVEt" class="empty hidden" id="libraryEmpty">
+          <div data-page-node-id="uwiU6GjXTAPYotvAGLiAci" class="empty-emoji"><!--pnid:wkafkiPYiUluLYMqS6z4Sn-->✎</div>
+          <p data-page-node-id="cDkXI5WmvAr3vLxjoGKYgZ"><!--pnid:eoBvEtbjdoEEPMoqSapLJJ-->还没有文案，点「+ 新文案」开始收藏吧</p>
+        </div>
+      </section>
+
+      <!--pnid:49d6y9u3No1PdAcgA9Ddi7--><!-- ---------- 每日记录 ---------- -->
+      <section data-page-node-id="j6qV1DpUAK7mtSqr33LUBo" class="view hidden" id="view-calendar">
+        <div data-page-node-id="eqrwecQSopxSvjSH1jfl9Z" class="view-head">
+          <h2 data-page-node-id="kdnaQwzOl8gTGiLqz5LG3k"><!--pnid:uYYyhuQ1m7p40vc57qNtEU-->每日记录</h2>
+          <div data-page-node-id="WKrfmwxd532JAKmYKkjujw" class="month-nav">
+            <button data-page-node-id="fuS79nHvyk4CoUl8GYz0Fa" class="icon-btn" id="prevMonth" title="上个月">
+              <svg data-page-node-id="rivvsOjea87FG3rW3URTnA" viewBox="0 0 24 24"><path data-page-node-id="8tm9QaAbSZTQB4uSDmKbMT" d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <span data-page-node-id="RJCsMvC6131dKepX7Tq1fW" class="month-label" id="monthLabel"></span>
+            <button data-page-node-id="Uunw5WLG8uHaOpEbuC15Tu" class="icon-btn" id="nextMonth" title="下个月">
+              <svg data-page-node-id="vmnu7exQvarmaMlsPdaCaQ" viewBox="0 0 24 24"><path data-page-node-id="PDmELaL9RhS6H3HijVfGMD" d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div data-page-node-id="lXmV0xiREXc4HD1lhXHgUn" class="calendar">
+          <div data-page-node-id="ZHAobSWI2xkfrCqNdqhOf0" class="cal-weekdays">
+            <span data-page-node-id="HQSluoMGLpXGHDS7aBitrq"><!--pnid:edGn5brkcfenP84HoLYw0k-->一</span><span data-page-node-id="Qhrmh37F8jr5FIKhmGd6Lz"><!--pnid:oQQ71xd7dY1e31di63CUzY-->二</span><span data-page-node-id="lV2lfycnLdHbNifqXS4lvK"><!--pnid:odWLAbZVSE7Ji5B4FVanmA-->三</span><span data-page-node-id="csukV9BxyExSTWUPv6soUq"><!--pnid:7ZXTHb0DA9xJMuN1E84KM2-->四</span><span data-page-node-id="RjgcgEDWAEohkB6Dk2rYCU"><!--pnid:znkRFGnhDd2V8tf4CxzBbI-->五</span><span data-page-node-id="xzCfMz6tGsSntd8n29BWTk"><!--pnid:FJAyZQPzTOU54n55LTezFR-->六</span><span data-page-node-id="s3WqecektexqDzqlvC3soG"><!--pnid:iU3Hw7qp89aT8wacxzN1C9-->日</span>
+          </div>
+          <div data-page-node-id="CeRFoY8xcIMzIch6JfDV4d" class="cal-grid" id="calGrid"></div>
+        </div>
+
+        <div data-page-node-id="JFFAQ0gsVuxO8JGnQCa1zA" class="day-panel">
+          <div data-page-node-id="48nIIQpDuxCH2PMLc2KA7E" class="day-panel-head">
+            <div data-page-node-id="fXzSzoW72NYYl2dJTQB74x">
+              <h3 data-page-node-id="ca5QwU23Fz1jCN59FoJ8Tx" id="dayTitle"><!--pnid:z4GVkEFxe7z1gul3h5ZR4k-->选择日期</h3>
+              <p data-page-node-id="7qShczb5WBeZCEDdry6ekg" class="day-sub" id="daySub"><!--pnid:Z21eHYwwVQu8sk0SRFTfgH-->点击上方日历中的某一天</p>
+            </div>
+            <div data-page-node-id="ICN34UEDFUN2mGB7IkgU2z" class="day-actions hidden" id="dayActions">
+              <button data-page-node-id="j0haLbQNQ5GmCMEIfsk5JY" class="btn btn-primary btn-sm" id="dayWriteBtn"><!--pnid:tIOmQwQtECkHU1hiMhTxBZ-->+ 写一条</button>
+              <button data-page-node-id="mb2nZhEbW8uTUWWgioX8up" class="btn btn-ghost btn-sm" id="dayPickBtn"><!--pnid:qtHlBZ3YCq2Uw5Vx88N5o4-->从文案库选</button>
+            </div>
+          </div>
+          <div data-page-node-id="R1gIEK0AqjjvEAIjunmjGt" class="day-notes" id="dayNotes"></div>
+        </div>
+      </section>
+
+      <!--pnid:ZgVSnxZvhOiTXAx40mbKl7--><!-- ---------- 设置 ---------- -->
+      <section data-page-node-id="L9hDsZ6GiAkMDo1lGwKd6L" class="view hidden" id="view-settings">
+        <div data-page-node-id="LxGqvjKA9TslcYvHHxN6xz" class="view-head"><h2 data-page-node-id="e2orFBFAYT3U5SEfiIQYwE"><!--pnid:2pKmvgGj9w3CZDvS2f81qz-->设置</h2></div>
+
+        <div data-page-node-id="pnQCCoW0iWuiJISe1o68yX" class="settings-group">
+          <h4 data-page-node-id="HWC9j0dcpEphCbjjM9bnaD"><!--pnid:TgPESReBSIsXiYjES52Ao9-->数据备份</h4>
+          <p data-page-node-id="yw1r8M92mjAgL1vP4oO6yR" class="settings-desc"><!--pnid:7xKyrYYfVhj8tzYxBzbbuR-->数据加密保存在云端。建议定期导出一份明文备份到自己手里。</p>
+          <div data-page-node-id="9fOUxozDiV1KUJy794X2Xr" class="btn-row">
+            <button data-page-node-id="0lpNigcuHLTonAWClsOMdk" class="btn btn-ghost" id="exportBtn"><!--pnid:6AqiKfRX2VESzYE3HYQCPB-->导出备份（JSON）</button>
+            <label data-page-node-id="jv3T1yoFsXfZdJ4gek1GKk" class="btn btn-ghost file-label"><!--pnid:vRPpjHZ84sWETizCKmeYH9-->导入备份<input data-page-node-id="GQxHniUlLun7sZYEysiRpJ" accept="application/json,.json" id="importFile" type="file"></label>
+          </div>
+        </div>
+
+        <div data-page-node-id="68gPkjVQ4T2YQnU4Rz9awf" class="settings-group">
+          <h4 data-page-node-id="Wf0tq70qNizcyAPamd2ENz"><!--pnid:tupS8X4jFfttugvGy3Rzib-->安全</h4>
+          <p data-page-node-id="Aybs2J9Rale95aPeiXeeAV" class="settings-desc"><!--pnid:JmyMUfYU6Rs9qX2pEoRpFD-->密码即密钥，用于加密解密。修改密码会重新加密全部数据。</p>
+          <button data-page-node-id="dgiCMLNAP2QPL8RaLjMpme" class="btn btn-ghost" id="changePwdBtn"><!--pnid:S8OdggfG4shSNROtHeDpOs-->修改密码</button>
+        </div>
+
+        <div data-page-node-id="fHgsUTSeQ0NOtJCZgZCCTT" class="settings-group">
+          <h4 data-page-node-id="J0KCdopEgOdGpRTk7gXJLS"><!--pnid:UXCWxTW2nvKS1JdsCzQEWA-->同步</h4>
+          <p data-page-node-id="AHpTzk8VNbnh1nuxvwynC8" class="settings-desc"><!--pnid:B00kLejaR1upd9im3VhR0c-->所有改动会自动同步。也可手动从云端重新拉取。</p>
+          <button data-page-node-id="xydFeEYK5DdEQLF2Dsfl5x" class="btn btn-ghost" id="syncBtn"><!--pnid:WsXyuVlj2CKBW9Dtn1KlZ2-->立即同步</button>
+          <span data-page-node-id="JQzOcTbS8ZTHurpUz4GJ1h" class="sync-inline" id="syncStatus2"></span>
+        </div>
+
+        <div data-page-node-id="ldOvYEy5AMYFOM0mrEgzFt" class="settings-group danger-zone">
+          <h4 data-page-node-id="diljG8Xf6SeFMDvWPArxQh"><!--pnid:f85dP9pyuDhc1fgnZ4DA3S-->危险操作</h4>
+          <button data-page-node-id="gs04XVz3xW3ww8hZqZQGKh" class="btn btn-danger" id="wipeBtn"><!--pnid:5AZFgOQzEJvKX36Pv3vpOQ-->清空全部数据</button>
+        </div>
+
+        <div data-page-node-id="h0VqK9MnKswVpMQRKIoDN7" class="settings-foot"><!--pnid:cfrBS2TNn48erdjegG2nqh-->字句 · 云端加密，只属于你</div>
+      </section>
+    </main>
+
+    <!--pnid:rNbl54IlZCmrdSF7vZc95O--><!-- 底部导航（移动端） -->
+    <nav data-page-node-id="p4SbhA2au0BCnh2RTTz13P" class="bottom-nav">
+      <button data-page-node-id="PjvgEDMFi4p2wZltpwQF1Z" class="nav-item active" data-view="library">
+        <svg data-page-node-id="OV00aOtuLRUWzW4KFCuy8G" viewBox="0 0 24 24"><path data-page-node-id="o0sviKK5k4spLQdY3PWrpU" d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h5"/></svg>
+        <span data-page-node-id="syZHFhzE90CoyxixUaSbLZ"><!--pnid:aGOupn0Q7cjLHDpkVgMgMy-->文案库</span>
+      </button>
+      <button data-page-node-id="CebI8StiPJrswwQzpQVr3G" class="nav-item" data-view="calendar">
+        <svg data-page-node-id="t7u7BIMGMpQXA5qSyCKd1t" viewBox="0 0 24 24"><path data-page-node-id="0PE508WCiHFTHBJ7VWglba" d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>
+        <span data-page-node-id="R4OJn2oEvDXglATVVNh9g2"><!--pnid:k0Zlriy2FcT1IVhWf47oaB-->每日记录</span>
+      </button>
+      <button data-page-node-id="Bj9rwIdYzasPGQmuxsuJFL" class="nav-item" data-view="settings">
+        <svg data-page-node-id="UXdsjKxV36EAHpkwZFN379" viewBox="0 0 24 24"><path data-page-node-id="rGesFpKU6tsV7YvkJpV6Lq" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21h-4v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1L4.1 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H3v-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3A1.7 1.7 0 0 0 10 3V3h4v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1H21v4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        <span data-page-node-id="vrdXMM5wGAo2DYeWg2eFzE"><!--pnid:BHGoghQzh08XQi7wMiiHIR-->设置</span>
+      </button>
+    </nav>
+  </div>
+
+  <!--pnid:qMX53yxxeBXXCWBR7WsAmZ--><!-- ===================== 弹窗 ===================== -->
+  <div data-page-node-id="4SmewqT8WcGFmx5AQQqt2q" class="modal hidden" id="modal">
+    <div data-page-node-id="VqbFnqHNsCzRBwkjI3sZgB" class="modal-mask" data-close="1"></div>
+    <div data-page-node-id="hlr7LaYoSM2SzILuwqQj6p" class="modal-box">
+      <div data-page-node-id="8um5XIJJvXDgRbpnYPK550" class="modal-head">
+        <h3 data-page-node-id="8743HBpKscFnuuD5tyigVm" id="modalTitle"><!--pnid:Z2LfMSiYwET7PpPoLZ8lhW-->编辑文案</h3>
+        <button data-page-node-id="1SNSYeqUcMZc1u1PTkv27r" class="icon-btn" id="modalClose" title="关闭">
+          <svg data-page-node-id="Mfe5sIQTvWh3i2OfW7R2l4" viewBox="0 0 24 24"><path data-page-node-id="vziSXUVpbzdcoxDkAL0r7H" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div data-page-node-id="mvLXD8qruEG64bMg7kgrOO" class="modal-body" id="modalBody"></div>
+      <div data-page-node-id="ehGtF1Se78bCD3JbYRIJZE" class="modal-foot" id="modalFoot"></div>
+    </div>
+  </div>
+
+  <!--pnid:7i1BvjKSifXRlga4S4bGpP--><!-- 附件查看器 -->
+  <div data-page-node-id="lEQ3EgDnDzmOli7cJuaLq8" class="viewer hidden" id="viewer">
+    <div data-page-node-id="NMi1SXLdk1irx1w1B7085Z" class="viewer-head">
+      <span data-page-node-id="Tyl4o0dg9D82G9QxMbV73o" id="viewerName" style="font-size:14px; word-break:break-all"></span>
+      <div data-page-node-id="jOgF4TZvUZzTi1DI48gtnd" style="display:flex; gap:6px; align-items:center">
+        <button data-page-node-id="OIgRub6ZhjPeuue4sVdoCr" class="btn btn-sm" id="viewerDownload" style="background:rgba(255,255,255,.15); color:#fff"><!--pnid:0xzHVkpenXVa3cv17CYB0T-->下载</button>
+        <button data-page-node-id="9VG5u6ZFDku1RgziX6weDS" class="icon-btn" id="viewerClose" title="关闭">
+          <svg data-page-node-id="gHVAqsPvra9nLjLNrtDCnE" viewBox="0 0 24 24"><path data-page-node-id="TNk0Dq6EhYT03kPSCCJOqu" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div data-page-node-id="gTQJWY0vnrTNy5C6hOxUUD" class="viewer-body" id="viewerBody"></div>
+  </div>
+
+  <!--pnid:4Eksk9mMaRvidAp6k0AfnB--><!-- 轻提示 -->
+  <div data-page-node-id="rW0RLKwCLYpzRDvfmWgi7D" class="toast hidden" id="toast"></div>
+
+  <script data-page-node-id="R66f75IpMYaBk6mBItJmaq" src="config.js"></script>
+  <script data-page-node-id="UYNtaKo5piGOIn0zseIIFq" src="app.js"></script>
+</body>
+</html>
